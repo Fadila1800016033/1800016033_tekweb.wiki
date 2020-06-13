@@ -37,13 +37,25 @@ Agar dapat mengakses melalui Google atau yang lainya maka kita harus memindahkan
 
 1. yaitu dengan menuliskan perintah _**git init**_ untuk menginisialisasi 
 
+![11](https://user-images.githubusercontent.com/62318507/84568359-1e70ab00-ada9-11ea-9f7d-cb3b66d3df58.PNG)
+
 2. Kemudian menuliskan perintah **_git status_** untuk melihat file apa saja yang belum terupload 
+
+![22](https://user-images.githubusercontent.com/62318507/84568360-1fa1d800-ada9-11ea-836d-0f2fa8263ccb.PNG)
 
 3. Setelah itu _**git add .**_ untuk menambahkan / mengupload file yang belum terupload 
 
+![33](https://user-images.githubusercontent.com/62318507/84568361-20d30500-ada9-11ea-8a2f-0f9ab8db68a7.PNG)
+
 4. Kemudian menuliskan perintah **_git commit -m "Nama Commit_**
+
+![44](https://user-images.githubusercontent.com/62318507/84568362-216b9b80-ada9-11ea-97ac-ced4265199f7.PNG)
 
 5. Setelah itu meeremotenya dengan perintah **_git remote add origin https://github.com/Fadila1800016033/1800016033_tekweb.git
 _**
 
+![55](https://user-images.githubusercontent.com/62318507/84568363-229cc880-ada9-11ea-8355-9f45111e1ce3.PNG)
+
 6. Setelah itu baru kita mempushnya dengan perintah **_git push -u origin master_**
+
+![66](https://user-images.githubusercontent.com/62318507/84568358-1c0e5100-ada9-11ea-833d-fa9921f5aa12.PNG)
